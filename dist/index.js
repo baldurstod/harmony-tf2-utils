@@ -5,8 +5,9 @@ var Tf2Team;
     Tf2Team[Tf2Team["Blu"] = 1] = "Blu";
 })(Tf2Team || (Tf2Team = {}));
 
+// TODO: move this to https://github.com/baldurstod/loadout
 const legacyWarpaints = new Map();
-function setLegacyWarpaint(oldId, newId) {
+function setLegacyWarpaint(oldId, newId /*todo: turn into number and add style right now newId is under the form "194~0" */) {
     legacyWarpaints.set(oldId, newId.replace(/\~\d+/, ''));
 }
 function getLegacyWarpaint(id) {
