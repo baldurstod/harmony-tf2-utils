@@ -7,9 +7,9 @@ export declare interface ProtoDefID {
     defindex: number;
 }
 
-export declare function setLegacyWarpaint(oldId: Tf2ItemId, newId: string): void;
+export declare function setLegacyWarpaint(oldId: Tf2ItemId, newId: Tf2ItemId): void;
 
-export declare type Tf2ItemId = string | number;
+export declare type Tf2ItemId = number;
 
 export declare enum Tf2Team {
     None = -1,
